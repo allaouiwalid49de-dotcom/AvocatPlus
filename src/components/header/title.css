@@ -1,0 +1,30 @@
+.title {
+    display: inline-block;
+    font-size: 12pt;
+    font-family: title;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background-color: white;
+    box-shadow: 0 1px 10px teal;
+
+}
+@font-face {
+    font-family: title;
+    src: url("./CaviarDreams_Bold.ttf");
+}
+ .one {
+    font-size: 20pt;
+    color: rgb(98, 165, 31);
+ }
+ .lex {
+     margin-top: 0.8rem;
+     margin-bottom: 0.8rem;
+     margin-left: 9rem;
+    
+ }
+ hr {
+     margin: auto;
+     width: 85%;
+
+ }
