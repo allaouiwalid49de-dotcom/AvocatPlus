@@ -38,29 +38,20 @@ export default function Dossiers() {
       name: "Rachid Lahlou" 
 
     }, 
-    { 
-      id: 8, 
-      name: "Nada Kettani" 
-
-    }, 
-    { 
-      id: 9, 
-      name: "Omar Chraibi" 
-
-    }, 
+  
     { 
       id: 10, 
-      name: "Asmae Rahmani" 
+      name: "Amine Rahmani" 
 
     }, 
     { 
       id: 11, 
-      name: "Mehdi Ouali" 
+      name: "Maria Ouali" 
 
     }, 
     { 
       id: 12, 
-      name: "Kawtar Skalli" 
+      name: "Karim Skalli" 
 
     }, 
 
@@ -112,7 +103,12 @@ export default function Dossiers() {
 
     },
   ]);
-
+  const clients = [
+      { id: 1, name: "Ali Benali", email: "ali@cabinet.ma", phone: "0612345678", city: "Casablanca" },
+      { id: 2, name: "Sara El Idrissi", email: "sara@cabinet.ma", phone: "0623456789", city: "Rabat" },
+      { id: 3, name: "Youssef Amrani", email: "youssef@cabinet.ma", phone: "0634567890", city: "Marrakech" },
+      { id: 4, name: "Imane Zohairi", email: "imane@cabinet.ma", phone: "0645678901", city: "Fès" }
+  ];
   const [form, setForm] = useState({
     dossier: "",
     client: "",
@@ -169,12 +165,15 @@ export default function Dossiers() {
         onChange={(e) => setForm({ ...form, dossier: e.target.value })}
       />
 
-      <input
-        placeholder="Client"
-        type="text"
-        value={form.client}
-        onChange={(e) => setForm({ ...form, client: e.target.value })}
-      />
+      <select
+      value={form.client}
+      onChange={(e) => setForm({ ...form, client: e.target.value})}
+      >
+        <option value="">Client</option>
+        {clients.map((c) => (
+          <option key={c.id} value={c.name}>{c.name}</option>)
+        )}
+      </select>
 
       <select
         value={form.avocat}
@@ -225,7 +224,7 @@ export default function Dossiers() {
           </tr>
           {filteredDossiers.map((d) => (
             <tr key={d.id}>
-              <td>{d.dossier}</td>
+              <td>DOS-{d.dossier}</td>
               <td>{d.client}</td>
               <td>{d.avocat}</td>
               <td>{d.DatePlainte}</td>

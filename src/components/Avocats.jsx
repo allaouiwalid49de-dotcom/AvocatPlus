@@ -62,25 +62,10 @@ export default function Avocats() {
       email: "r.lahlou@cabinet.ma",
       phone: "0678901234"
     },
-    {
-      id: 8,
-      name: "Nada Kettani",
-      speciality: "Avocate en droit fiscal",
-      image: "https://i.pravatar.cc/150?img=50",
-      email: "n.kettani@cabinet.ma",
-      phone: "0689012345"
-    },
-    {
-      id: 9,
-      name: "Omar Chraibi",
-      speciality: "Avocat en droit administratif",
-      image: "https://i.pravatar.cc/150?img=15",
-      email: "o.chraibi@cabinet.ma",
-      phone: "0690123456"
-    },
+    
     {
       id: 10,
-      name: "Asmae Rahmani",
+      name: "Amine Rahmani",
       speciality: "Avocate en droit des contrats",
       image: "https://i.pravatar.cc/150?img=51",
       email: "a.rahmani@cabinet.ma",
@@ -88,7 +73,7 @@ export default function Avocats() {
     },
     {
       id: 11,
-      name: "Mehdi Ouali",
+      name: "Maria Ouali",
       speciality: "Avocat en droit des assurances",
       image: "https://i.pravatar.cc/150?img=16",
       email: "m.ouali@cabinet.ma",
@@ -96,7 +81,7 @@ export default function Avocats() {
     },
     {
       id: 12,
-      name: "Kawtar Skalli",
+      name: "Karim Skalli",
       speciality: "Avocate en droit international",
       image: "https://i.pravatar.cc/150?img=52",
       email: "k.skalli@cabinet.ma",
@@ -142,7 +127,7 @@ export default function Avocats() {
       <button className="aj" onClick={() => setAfficherFormulaire(!afficherFormulaire)}>
         <FaPlus/> Ajouter Avocat
       </button>
-
+      <hr/>
       {afficherFormulaire && (
         <div className="add-form">
           <h3>Ajouter un avocat</h3>

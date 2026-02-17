@@ -7,6 +7,7 @@
     top: 0;
     background-color: white;
     box-shadow: 0 1px 10px teal;
+    cursor: pointer;
 
 }
 @font-face {
@@ -22,9 +23,4 @@
      margin-bottom: 0.8rem;
      margin-left: 9rem;
     
- }
- hr {
-     margin: auto;
-     width: 85%;
-
  }
